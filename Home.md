@@ -23,6 +23,3 @@ Done ✅
 And Select Minecraft if you install app that support mcaddon file
 
  And Done
-
-
-### Have fun in my mod
