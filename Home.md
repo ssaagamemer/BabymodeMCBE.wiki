@@ -23,3 +23,8 @@ Done ✅
 And Select Minecraft if you install app that support mcaddon file
 
  And Done
+
+***
+iOS
+
+IDK lol
