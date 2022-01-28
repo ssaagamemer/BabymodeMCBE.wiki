@@ -1,1 +1,1 @@
-[Go to Issues](A)
+[Go to Issues](#7)
