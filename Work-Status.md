@@ -1,1 +1,1 @@
-[Go to Issues](#7)
+[Go to Issues](https://github.com/ssaagamemer/BabymodeMCBE/issues/7)
