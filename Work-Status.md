@@ -11,4 +11,4 @@
 
 - [ ] Custom Difficulty
 
-- [x] Auto Enchant function
+- [x]    Auto Enchant function
