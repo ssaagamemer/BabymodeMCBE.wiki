@@ -1,14 +1,14 @@
 # Work Status
-[] Sheld lvl 3 to 5
+[ ] Sheld lvl 3 to 5
 
-[] Tree Growth to Super tree
+[ ] Tree Growth to Super tree
 
-[] Custom Command
+[ ] Custom Command
 
-[] Lucky Leaves and tree lvl 2 to 5
+[ ] Lucky Leaves and tree lvl 2 to 5
 
-[] Custom Item Texture And Working
+[ ] Custom Item Texture And Working
 
-[] Custom Difficulty
+[ ] Custom Difficulty
 
-[x] Auto Enchant function
+[ ] Auto Enchant function
