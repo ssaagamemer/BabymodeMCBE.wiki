@@ -6,7 +6,7 @@ How to install
 
 Extract File
 
-And Copy or move to Android/data/com.mojang.minecraft/games/resorce_pack and behavior pack (Separate)
+And Copy or move to Android/data/com.mojang.minecraft/files/games/resorce_pack and behavior pack (Separate)
 
 And Open The Game 
 
